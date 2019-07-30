@@ -1,4 +1,5 @@
-Cada estudiante deberá elaborar un portafolio digital que sirva como una
+Cada estudiante deberá elaborar un portafolio digital que corresponderá al 5% de la nota
+total del curso que sirva como una
 bitácora de lo visto en clase. Durante el semestre se seleccionarán alguna
 actividades en clase que serán evaluadas dentro del rubro del portafolio. El
 profesor estará en la potestad de solicitar a los estudiantes los portafolios
