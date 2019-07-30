@@ -1,0 +1,1 @@
+* Feriado, no hubo lecciones.
