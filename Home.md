@@ -7,3 +7,6 @@ para revisarlos durante el semestre las veces que considere conveniente y
 para cada revisión se realizará una evaluación que al final se utilizará para la
 nota final de este rubro. Para el portafolio se brindará una especificación con
 la forma y los aspectos que serán evaluados.
+
+En la parte de la derecha de esta Wiki vendrán las distintas bitácoras con el siguiente formato:
+"**Semana del semestre**" "**.**" "**Si corresponde al primer o segundo día de lecciones de esa semana**" "**.**" "**Fecha**".
