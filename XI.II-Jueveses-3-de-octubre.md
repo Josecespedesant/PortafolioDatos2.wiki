@@ -1,3 +1,5 @@
+Se realizó el quiz 6.
+
 ATA: Advance Technology Advancement
 Al salir SATA (Serial), ATA pasó a ser PATA (Paralelo).
 SCSI: Conjunto de estándares para conectar un PC con un dispositvo.
