@@ -98,3 +98,62 @@ There are three common possibilites to structure a file
 * **Character special files** are related to I/O and used to model devices such as printers, terminals, and networks.
 * **Archivos binarios** are executable programs.
 
+Existen dos formas de acceder a la información de los archivos:
+
+* Sequential Access:
+- Provided in early operating systems.
+- A process could only read all the bytes or records in a file in order, starting at the beginning, but couldn't skip around and read as often as needed.
+- Used when the storage was magnetic tape.
+* Random Access File:
+- Introduced with the usage of disks.
+- Allow to read bytes or records of a file out of order or to access records by key rather than by position.
+- Essential for many applications, for example database systems.
+
+## File metadata
+
+![](https://d2vlcm61l7u1fs.cloudfront.net/media%2F8b0%2F8b0f2e5f-5aa7-466d-b758-f8f228281138%2FphprrO2Bm.png)
+
+## Directories
+
+* Special files used to keep track of files.
+* The simplest form of directory system is having one directory containing all files.
+* Having all files in a single directory was not useful for general applications.
+* A hierarchical directory system (tree of directories) allowed to have as many directories as needed grouped in a suitable way.
+
+![](https://www.webopedia.com/FIG/DIRECTOR.gif)
+
+## Layout
+
+* File systems are stored on disks.
+* Sector 0 of the disk is called Master Boot Record (MBR) and is used to boot the computer.
+* At the end of the MBR is the partition table.
+
+![](https://gcallah.github.io/OperatingSystems/graphics/FileSystemLayout.PNG)
+
+* Boot block:
+* Super block:
+* I-node: Almacena la metadata de cada archivo
+
+* How to keep track of which block go with which file?
+
+- Contiguous allocation: All blocks of a file are physically next one of each other.
+
+![](https://images.slideplayer.com/27/9072630/slides/slide_2.jpg)
+
+> Principal problema: La desfragmentación, es extremadamente caro en memoria secundaria.
+
+- Linked-List allocation: Keep each file as a linked list of disk blocks.
+
+![](https://gcallah.github.io/OperatingSystems/graphics/Linkedlist.png)
+
+> Random access is painful (Ya no hay Random access)
+> These pointers are on the disk not on memory
+
+- i-Nodes (index-node): Associate each file with a data structure which lists the attributes and disk addresses of the file's block.
+
+![](https://miro.medium.com/max/2682/1*u6kVsD_Yl3DY43IJAixDqw.png)
+
+* 15 pointers, 12 pointers to data blocks, 13th indirect block, block containing pointers to data blocks, 14th doubly indirect data blocks (128 pointers), 15th triply indirect data blocks.
+
+> Maximum File Size: 2113676 data blocks * 512 kB = 1032 GB
+> The main advantage of this scheme is that the i-node need to be in memory only when the corresponding file is opened. (Less overhead)
