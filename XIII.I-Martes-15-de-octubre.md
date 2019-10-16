@@ -157,3 +157,6 @@ Existen dos formas de acceder a la información de los archivos:
 
 > Maximum File Size: 2113676 data blocks * 512 kB = 1032 GB
 > The main advantage of this scheme is that the i-node need to be in memory only when the corresponding file is opened. (Less overhead)
+
+### Tarea moral
+Revisar que es un i-node.
