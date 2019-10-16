@@ -91,3 +91,10 @@ There are three common possibilites to structure a file
 - Los bloques o record no necesariamente tienen el mismo tamaño.
 - La operación básica no es obtener el siguiente record, sino más bien, obtener el record con una llave específica.
 
+## File types
+
+* **Regular files** Contain user information.
+* **Directories** are system files for maintaining the structure of the file system.
+* **Character special files** are related to I/O and used to model devices such as printers, terminals, and networks.
+* **Archivos binarios** are executable programs.
+
