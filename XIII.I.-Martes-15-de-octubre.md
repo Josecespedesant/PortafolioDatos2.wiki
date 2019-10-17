@@ -2,15 +2,15 @@ Se repasó lo que se vio la clase pasada.
 
 Raid 10:
 
-* Often referred to RAID 1+0.
-* Mirroring and Striping.
-* Data is written in stripes across primary disks.
-* The primary disks have been mirrored to the secondary disks.
+* A menudo se refiere a RAID 1 + 0.
+* Mirroring y striping
+* Los datos se escriben en stripes en los discos primarios.
+* Los discos primarios se les hace mirroring en los discos secundarios.
 
-* Minimum 4 disks. (Complejo de implementar)
-* Excellent redundancy.
-* Excellent performance.
-* Best option to mission critical applications.
+* Minimo 4 discos. (Complejo de implementar)
+* Excelente redundancia.
+* Excelenet rendimiento.
+* La mejor opción para aplicaciones de misión crítica.
 
 * Si se tiene una aplicación que es crítica se recomienda tener este RAID.
 
