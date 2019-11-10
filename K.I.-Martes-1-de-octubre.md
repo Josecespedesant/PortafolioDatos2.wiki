@@ -38,3 +38,5 @@ Cabezas de lectura / escritura: interfaz entre el campo magnético donde se alma
 ![](https://c8.alamy.com/compes/ebn7hc/unidad-de-disco-duro-y-cabezal-de-lectura-escritura-ebn7hc.jpg)
 
 Cilindro: Todas las pistas X de todos los platos.
+
+![](http://www.alegsa.com.ar/Imagen/cilindro_sector_cabezal.png)
