@@ -16,6 +16,8 @@ Archivos de calidad, atributos de calidad.
 
 ### ISO
 
+![](https://www.electronicrecyclingassociation.ca/wp-content/uploads/2019/07/logo-iso.png)
+
 Se divide en:
 
 * Metricas extremas.
@@ -36,9 +38,13 @@ Atributos relacionados con funcionalidad:
 
 ### Pruebas de caja negra
 
+![](http://softwaretestingfundamentals.com/wp-content/uploads/2010/12/black_box_testing-300x149.gif)
+
 No se ve lo que hay dentro del sistema, solo se trabaja con la salida.
 
 ### Pruebas de caja blanca
+
+![](http://www.invensis.net/blog/wp-content/uploads/2015/04/White-Box-Software-Testing-Invensis1.jpg)
 
 Se ve lo que hay dentro del sistema.
 Tipos de prueba:
