@@ -1,4 +1,4 @@
-Se realizó el primer quiz, a su vez se revisó la tarea moral respecto a qué pasaba con el stack con las llamadas recursivas y la diferencia entre malloc y calloc.
+Se realizó el Quiz 1, a su vez se revisó la tarea moral respecto a qué pasaba con el stack con las llamadas recursivas y la diferencia entre malloc y calloc.
 
 ... continuación.
 
