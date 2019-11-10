@@ -84,4 +84,16 @@ WHERE E.carnet IN ('2017080238','2017097147')
 
 ***
 
-Se realizó la segunda actividad del curso.
+## Segunda actividad
+
+### Instrucciones
+
+A cada grupo se le entregarán una serie de conceptos asociados al tema asignado y deben realizar un
+agrupamiento lógico de los conceptos. Una vez que el profesor brinde el visto bueno del agrupamiento
+deben elaborar un mapa conceptual que refleje el agrupamiento y que permita describir el contenido del
+tema asignado, a través de los conceptos y sus relaciones.
+
+
+### Respuesta
+
+![](https://i.imgur.com/beRMeke.png)
