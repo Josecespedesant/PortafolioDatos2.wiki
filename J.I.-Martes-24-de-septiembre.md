@@ -13,6 +13,8 @@ Veremos algunas técnicas importantes utilizadas en el diseño de algoritmos efi
 
 ## Divide y conquistaras
 
+![](https://cosasdelorca.com/wp-content/uploads/2019/04/divide-y-venceras.jpg)
+
 * Divida la instancia del problema dado en subproblemas.
 
 * Conquista los subproblemas resolviéndolos recursivamente.
@@ -36,7 +38,9 @@ Ejemplos:
 * Búsqueda binaria
 * Merge Sort
 
-## Retroceso
+## Backtracking
+
+![](https://static.javatpoint.com/tutorial/daa/images/backtracking-introduction.png)
 
 * Es una forma metódica de probar varias secuencias de decisiones, hasta que encuentre una que funcione.
 
