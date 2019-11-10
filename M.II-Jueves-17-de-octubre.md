@@ -24,10 +24,13 @@ Se retomó levemente el tema de los inodos.
 
 * Estos algoritmos permiten que los datos originales se reconstruyan perfectamente a partir de los datos comprimidos.
 
-### Código Huffman
+## Código Huffman
 
 * David Huffman desarrolló el algoritmo como estudiante en una clase de teoría de la información en el MIT en 1950.
 * El algoritmo ahora es probablemente el componente más utilizado del algoritmo de compresión, utilizado como el back-end de GZIP, JPEG y muchas otras utilidades.
+
+### Compresión
+
 * La idea detrás de la codificación de Huffman es asignar códigos binarios lo más cortos posible a los símbolos que aparecen con mayor frecuencia en los datos.
 * Los símbolos con poca frecuencia se asignarán a códigos binarios de mayor longitud.
 * El algoritmo Huffman construye un árbol binario, este árbol se usa para asignar códigos a los símbolos de entrada.
@@ -41,6 +44,6 @@ Se retomó levemente el tema de los inodos.
 
 ![](http://homes.sice.indiana.edu/yye/lab/teaching/spring2014-C343/images/Huffman-tree-Fig5.24.png)
 
-## Huffman code (Decompression)
+### Descompresión
 
 El proceso de descompresión es simplemente una cuestión de traducir el flujo de códigos de prefijo a un valor de byte individual, generalmente atravesando el árbol de Huffman nodo por nodo a medida que cada bit se lee del flujo de entrada. Alcanzar un nodo hoja necesariamente termina la búsqueda de ese valor de byte particular. El valor de la hoja representa el carácter deseado. Por lo general, el Árbol Huffman se construye utilizando datos ajustados estadísticamente en cada ciclo de compresión, por lo tanto, la reconstrucción es bastante simple. De lo contrario, la información para reconstruir el árbol debe enviarse por separado.
