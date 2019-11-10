@@ -1,4 +1,4 @@
-Se realizó el quiz 6.
+Se realizó el Quiz 6.
 
 ATA: Advance Technology Advancement
 Al salir SATA (Serial), ATA pasó a ser PATA (Paralelo).
