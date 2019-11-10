@@ -1,4 +1,4 @@
-Se realizó el segundo quiz del semestre.
+Se realizó el Quiz 2.
 
 # Análisis de algoritmos
 
