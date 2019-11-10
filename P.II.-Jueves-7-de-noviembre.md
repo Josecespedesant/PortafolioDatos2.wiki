@@ -1,6 +1,6 @@
 ## Último día de clases
 
-Se realizó el último quiz.
+Se realizó el Quiz 10.
 
 Se hizo una actividad donde se comió pizza.
 
