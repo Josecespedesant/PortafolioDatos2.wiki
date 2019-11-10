@@ -77,8 +77,6 @@ Partes de un algoritmo voraz:
 
 R/ Por un fallo en el hardware.
 
-### Categories:
-
 ### Categorías:
 
 * Algoritmos numéricos:
