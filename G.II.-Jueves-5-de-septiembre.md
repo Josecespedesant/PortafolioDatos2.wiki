@@ -1,1 +1,1 @@
-Se realizó el tercer quiz del semestre.
+Se realizó el Quiz 3.
