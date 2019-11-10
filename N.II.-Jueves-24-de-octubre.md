@@ -1,4 +1,5 @@
 Se realizaron los quices 8 y 9.
+
 Se realizaron las exposiciones de los algoritmos de compresión.
 
 ## LZ77
