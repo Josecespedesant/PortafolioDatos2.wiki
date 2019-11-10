@@ -2,96 +2,96 @@
 
 ## Algorítmos genéticos
 
-* In the 50's and 60's computer scientists studied evolutionary systems with the idea of use them aas a tool to optimize engineering problems
+* En los años 50 y 60, los informáticos estudiaron los sistemas evolutivos con la idea de usarlos como una herramienta para optimizar problemas de ingeniería.
 
-* Developed by John Henry Holland (1970's)
+* Desarrollado por John Henry Holland (1970's)
 
-* Inspired by biological evolution process
+* Inspirado en el proceso de evolución biológica.
 
-Based on concepts like:
+Basado en conceptos como:
 
-* Natural Selection
-* Genetic Inheritance
-* Mutations
+* Seleccion natural
+* Herencia genética
+* Mutaciones
 
 * Basado en el trabajo de Charles Darwin (1859)
 
-* Genetic Algorithms (GAs) are adaptive heuristic search algortihm based on the evolutionary ideas of natural selection and genetics
+* Los algoritmos genéticos (AG) son algoritmos de búsqueda heurística adaptativa basados en las ideas evolutivas de la selección natural y la genética.
 
-* They represent an intelligent exploitation of a random search used to solve optimization problems
+* Representan una explotación inteligente de una búsqueda aleatoria utilizada para resolver problemas de optimización
 
-* No es totalmente random, they exploit historical information to direct the search
+* No es totalmente aleatorio, explotan información histórica para dirigir la búsqueda
 
-* This simulate the natural selection process
+* Esto simula el proceso de selección natural
 
-* Use techniques inspired by evolutionary biology such as inheritance, mutation, selection and recombination
+* Utilice técnicas inspiradas en la biología evolutiva, como la herencia, la mutación, la selección y la recombinación.
 
-### What have to be defined?
+### ¿Qué debe ser definido?
 
-* Genetic representation of the solution domain
-* Fitness function to evaluate the solution domain
+* Representación genética del dominio de la solución.
+* Función de aptitud para evaluar el dominio de la solución.
 
-### Evolution, some definitions:
+### Evolución, algunas definiciones:
 
-* Cell: contains chromosomes (string DNA)
-* Chromosome: set of genes (block DNA)
-* Genotype: collection of genes of a responsible for a particular trait
-* Reproduction: combination of genes of parents
-* Mutation: errors during reproduction
-* Fitness: how much it can reproduce before it dies
-* Survival of the fittest
+* Célula: contiene cromosomas (cadena de ADN)
+* Cromosoma: conjunto de genes (bloque de ADN)
+* Genotipo: colección de genes de un responsable de un rasgo particular
+* Reproducción: combinación de genes de padres
+* Mutación: errores durante la reproducción
+* Fitness: cuánto puede reproducirse antes de morir
+* Supervivencia del más apto
 
-### How it works?
+### ¿Cómo funciona?
 
-* Evolution starts with a random population, this is called first generation
-* In each generation, fitness of every individual is calculated
-* Several individuals are selected from the current population based on their fitness
-* These indivituals are combined to obtain new individuals
-* Some individuals are discarded from the new population (lowest fitness)
-* We have a new population, the next generation, this generation is used in the next iteration of the algorithm
+* La evolución comienza con una población aleatoria, esto se llama primera generación
+* En cada generación, se calcula la aptitud de cada individuo
+* Se seleccionan varios individuos de la población actual en función de su estado físico
+* Estos individuos se combinan para obtener nuevos individuos.
+* Algunas personas son descartadas de la nueva población (condición física más baja)
+* Tenemos una nueva población, la próxima generación, esta generación se usa en la próxima iteración del algoritmo
 
-### When has it finished?
+### ¿Cuándo ha terminado?
 
-* Reach a maximum number of generations
-* There is no change in the genetic material of the population
-* A suitable solution may or may not have reached
+* Alcanzar un número máximo de generaciones
+* No hay cambios en el material genético de la población.
+* Una solución adecuada puede o no haber alcanzado
 
-### More definitions
+### Más definiciones
 
-* Individual: Any possible solution
-* Population: Group of all the individuals
-* Search Space: All the possible solutions for a problem
-* Chromosome: Scheme/blueprint for an individual
-* Trait: Aspect of an individual
-* Genome: Collection of chromosomes for an individual
-
+* Individual: cualquier solución posible
+* Población: grupo de todos los individuos.
+* Espacio de búsqueda: todas las soluciones posibles para un problema
+* Cromosoma: esquema / plan para un individuo
+* Rasgo: Aspecto de un individuo
+* Genoma: colección de cromosomas para un individuo
 Representation of the solution:
 
-* Typical representation of a solution is an array of bits
-* Try to use a fixed length representation, this will facilitate the crossover
-* For example in problem, we can represent the solution of our problem as an array of 16 bits
+* La representación típica de una solución es una matriz de bits
+* Intente utilizar una representación de longitud fija, esto facilitará el cruce
+* Por ejemplo, en el problema, podemos representar la solución de nuestro problema como una matriz de 16 bits
 
-Bit Vectors
+Vectores de bits
 
-* Specialized type to work with bit arrays (boolean values)
-* No waste of space
-* There is not a type "bit" in some programming languages, we work with bigger types to represent a bit array (bytes)
-* Save space when we are going to transfer data over the network
-* Efficient use of resources
-* Used to compress data and encryption algorithms
-* You can represent a Bit Vector as follows:
+* Tipo especializado para trabajar con matrices de bits (valores booleanos)
+* Sin desperdicio de espacio
+* No hay un tipo "bit" en algunos lenguajes de programación, trabajamos con tipos más grandes para representar una matriz de bits (bytes)
+* Ahorre espacio cuando vamos a transferir datos a través de la red
+* Uso eficiente de los recursos.
+* Utilizado para comprimir datos y algoritmos de encriptación
+* Puede representar un vector de bits de la siguiente manera:
 
 int bit_vector = 0;
 
-this gives you a bit vector of 32 positions (4 bytes)
+esto te da un vector de bits de 32 posiciones (4 bytes)
 
-Fitness Function
+Función de la aptitud
 
-* Defined over the genetic representation
-* Measures the quality of a given solution
-* Defines which solutions have much more probabilities of a survive and reproduce
-* We want to maximize the fullness sensation given a constraint of an amount of calories
-* In our example:
+* Definido sobre la representación genética
+* Mide la calidad de una solución dada
+* Define qué soluciones tienen muchas más probabilidades de sobrevivir y reproducirse
+* Queremos maximizar la sensación de plenitud dada la restricción de una cantidad de calorías.
+
+* En nuestro ejemplo:
 
 fitness(solution) = fullness(solution)+calories(solution)
 
@@ -113,26 +113,26 @@ Flujo de un algorítmo genético
 6) Esos individuos son introducidos en la población
 7) ¿Terminó? Sí, fin. No, volver al paso 1.
 
-Initial Population
+## Población inicial
 
-* Randomly Generated, covering the entire search space
-* Population size depends on the problem (usually has several hundreds or thousands)
-* Solution may be seeded in areas where optimal solutions can be found
-* An small population can give you a local maximum, a huge population requires too much computational resources.
+* Generado aleatoriamente, cubriendo todo el espacio de búsqueda.
+* El tamaño de la población depende del problema (generalmente tiene varios cientos o miles).
+* La solución se puede sembrar en áreas donde se pueden encontrar soluciones óptimas.
+* Una población pequeña puede darle un máximo local, una población enorme requiere demasiados recursos computacionales.
 
-## Selection
+## Selección
 
-* During each generation you select a part of the population to create a new generation
-* Individuals are selected based on their fitness (proportional to the fitness)
-* There are other methods to select individuals for example, random
+* Durante cada generación, selecciona una parte de la población para crear una nueva generación.
+* Las personas se seleccionan en función de su estado físico (proporcional al estado físico).
+* Existen otros métodos para seleccionar individuos, por ejemplo, al azar.
 
-## Reproduction
+## Reproducción
 
-* Crossover, mutation and inversion
-* For each new solution, select a pair of parents (proportional to their fitness)
+* Crossover, mutación e inversión.
+* Para cada nueva solución, seleccione un par de padres (proporcional a su estado físico).
 
-## Mutation and inversion
+## Mutación e inversión
 
-* Mutation (low probability) and inversion (very low probability)
-* In the mutation we select a random bit and add 1, discard the overflow
-* In the inversion select a random chain of bits and apply complement to this chain
+* Mutación (baja probabilidad) e inversión (muy baja probabilidad).
+* En la mutación seleccionamos un bit aleatorio y agregamos 1, descartamos el desbordamiento.
+* En la inversión, seleccione una cadena aleatoria de bits y aplique el complemento a esta cadena.
