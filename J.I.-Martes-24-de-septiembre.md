@@ -1,3 +1,5 @@
+Quiz 5.
+
 El diseño es un plan o dibujo producido para mostrar el aspecto y las funciones de un objeto antes de su construcción.
 
 Pensar antes de actuar.
