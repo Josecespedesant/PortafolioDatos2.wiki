@@ -61,5 +61,3 @@ Ejemplos:
 Ejemplo:
 
 * Problema de las 8 reinas
-
-## Programación dinámica
