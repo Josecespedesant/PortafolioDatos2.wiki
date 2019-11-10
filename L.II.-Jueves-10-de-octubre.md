@@ -1,4 +1,4 @@
-Se realizó quiz.
+Se realizó Quiz 7.
 
 Se compararon los distintos tipos de RAID. 
 
