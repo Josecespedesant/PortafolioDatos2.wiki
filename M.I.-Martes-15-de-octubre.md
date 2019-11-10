@@ -1,6 +1,6 @@
 Se repasó lo que se vio la clase pasada.
 
-Raid 10:
+## Raid 10
 
 * A menudo se refiere a RAID 1 + 0.
 * Mirroring y striping
@@ -14,75 +14,75 @@ Raid 10:
 
 * Si se tiene una aplicación que es crítica se recomienda tener este RAID.
 
-## File Systems
+## Sistemas de archivos
 
-* We have learned about external storage from a hardware point of view.
-* From now on, we will think of disks as linear sequence of blocks and supporting two operations:
-- Read block k
-- Write block k
+* Hemos aprendido sobre el almacenamiento externo desde el punto de vista del hardware.
+* De ahora en adelante, pensaremos en los discos como una secuencia lineal de bloques y que admitirán dos operaciones:
+- Leer bloque k
+- Escribir bloque k
 
-* But, if all we have are these two operations:
-- How do we find information?
-- How do keep one user from reading another's user data?
-- How do you know which blocks are free?
+* Pero, si todo lo que tenemos son estas dos operaciones:
+- ¿Cómo encontramos información?
+- ¿Cómo evitar que un usuario lea los datos de otro usuario?
+- ¿Cómo sabes qué bloques están libres?
 
-* Just like any other resources of the computer, the operating system provides an abstract representation: Files.
-* Files are logical units of information created by processes.
-* A disk may contain thousands of them, each one independent from the other.
+* Al igual que cualquier otro recurso de la computadora, el sistema operativo proporciona una representación abstracta: archivos.
+* Los archivos son unidades lógicas de información creadas por procesos.
+* Un disco puede contener miles de ellos, cada uno independiente del otro.
 
-* Information in files must be persistent: not affected by process creation or termination.
-* The part of the operating system dealing with files is known as the **file system**.
+* La información en los archivos debe ser persistente: no se ve afectada por la creación o terminación del proceso.
+* La parte del sistema operativo que se ocupa de los archivos se conoce como ** sistema de archivos **.
 
-There are many types of file systems:
+Existen muchos tipos de sistemas de archivos:
 
 * Ext2, Ext3
 * NTFS
 * FAT, FAT32
 * CDFS
-* Many other
+* Entre otros
 
-* Programmers use an API to interact with the file system.
+* Los programadores usan una API para interactuar con el sistema de archivos.
 
-### Requirements:
+### Requisitos:
 
-* Persistance
-* Speed
-* Size
-* Sharing (Compartir información de archivos con otros usuarios)
-* Protection
-* Easy of use
-* Random Access
+* Persistencia
+* Velocidad
+* Talla
+* Compartir (Compartir información de archivos con otros usuarios)
+* Proteccion
+* Fácil de usar
+* Acceso aleatorio
 
-* Disk: permanent storage
-* Block/Sector: The smallest writable unit by a disk or File System. The File System Block is always the same size as or larger than disk block size.
-* Partition: Subset of blocks.
-* Volume: Name of collection of blocks. Disk or partition initialized with the File System.
-* Superblock: Where the File System stores its critical information (Size, name, etc of the Volume).
+* Disco: almacenamiento permanente
+* Bloque / Sector: la unidad de escritura más pequeña por un disco o sistema de archivos. El Bloqueo del sistema de archivos es siempre del mismo tamaño o mayor que el tamaño del bloque de disco.
+* Partición: subconjunto de bloques.
+* Volumen: Nombre de la colección de bloques. Disco o partición inicializada con el Sistema de archivos.
+* Superbloque: donde el Sistema de archivos almacena su información crítica (Tamaño, nombre, etc. del Volumen).
 
-## File
+## Archivo
 
-A file is an abstraction mechanism.
+Un archivo es un mecanismo de abstracción.
 
-* Provides a way to store information on a disk and read it back later.
-* Shields the user from the details of how and where the information is stored and how the disks actually work.
+* Proporciona una forma de almacenar información en un disco y leerla más tarde.
+* Protege al usuario de los detalles de cómo y dónde se almacena la información y cómo funcionan realmente los discos.
 
-### File structure
+### Estructura de archivo
 
-There are three common possibilites to structure a file
+Hay tres posibilidades comunes para estructurar un archivo
 * Bytes de secuencia:
 
 - El sistema operativo no sabe o le importa qué está en el archivo. Solamente ve bytes.
 - Este tipo de archivos son llamados archivos planos.
 - Cualquier significado de estos bytes lo debe definir los programas a nivel de usuario.
-- UNIX y Windows 98 tenían este acercamiento.
+- UNIX y Windows 98 tuvieron este acercamiento.
 
-* Fixed length records:
+* Registros de longitud fija:
 
-- Los records pueden tener como un tamaño fijo como un tamaño variado, en este caso son de tamaño fijo.
-- El conjunto de record son llamados archivos.
-- Todos los records que conforman el archivo deben tener el mismo archivo.
-- A la hora de borrar registros es complicado, puesto que al borrarse deja un espacio libre y se debe de mover el resto para ajustar ese espacio vacío.
-- Se usa en sistemas operativos mainframe/midrange (Super computadoras).
+- Los registros pueden tener un tamaño fijo como un tamaño variado, en este caso son de tamaño fijo.
+- El conjunto de discos son llamados archivos.
+- Todos los registros que conforman el archivo deben tener el mismo archivo.
+- A la hora de borrar registros es complicado, poner que borrarse deja un espacio libre y se debe mover el resto para ajustar ese espacio vacío.
+- Se usa en sistemas operativos mainframe / midrange (Super computadoras).
 
 * Arbol de récord de secuencia
 
@@ -91,72 +91,73 @@ There are three common possibilites to structure a file
 - Los bloques o record no necesariamente tienen el mismo tamaño.
 - La operación básica no es obtener el siguiente record, sino más bien, obtener el record con una llave específica.
 
-## File types
+## Tipos de archivo
 
-* **Regular files** Contain user information.
-* **Directories** are system files for maintaining the structure of the file system.
-* **Character special files** are related to I/O and used to model devices such as printers, terminals, and networks.
-* **Archivos binarios** are executable programs.
+* ** Archivos regulares ** Contiene información del usuario.
+* ** Los directorios ** son archivos del sistema para mantener la estructura del sistema de archivos.
+* ** Los archivos especiales de caracteres ** están relacionados con E / S y se utilizan para modelar dispositivos como impresoras, terminales y redes.
+* ** Archivos binarios ** son programas ejecutables.
 
 Existen dos formas de acceder a la información de los archivos:
 
-* Sequential Access:
-- Provided in early operating systems.
-- A process could only read all the bytes or records in a file in order, starting at the beginning, but couldn't skip around and read as often as needed.
-- Used when the storage was magnetic tape.
-* Random Access File:
-- Introduced with the usage of disks.
-- Allow to read bytes or records of a file out of order or to access records by key rather than by position.
-- Essential for many applications, for example database systems.
+* Acceso secuencial:
+- Proporcionado en los primeros sistemas operativos.
+- Un proceso solo podía leer todos los bytes o registros en un archivo en orden, comenzando desde el principio, pero no podía omitirlo y leerlo tantas veces como fuera necesario.
+- Utilizado cuando el almacenamiento era cinta magnética.
+* Archivo de acceso aleatorio:
+- Introducido con el uso de discos.
+- Permitir leer bytes o registros de un archivo fuera de servicio o acceder a los registros por clave en lugar de por posición.
+- Esencial para muchas aplicaciones, por ejemplo, sistemas de bases de datos.
 
-## File metadata
+## Metadatos de archivo
 
 ![](https://d2vlcm61l7u1fs.cloudfront.net/media%2F8b0%2F8b0f2e5f-5aa7-466d-b758-f8f228281138%2FphprrO2Bm.png)
 
-## Directories
+## Directorios
 
-* Special files used to keep track of files.
-* The simplest form of directory system is having one directory containing all files.
-* Having all files in a single directory was not useful for general applications.
-* A hierarchical directory system (tree of directories) allowed to have as many directories as needed grouped in a suitable way.
+* Archivos especiales utilizados para realizar un seguimiento de los archivos.
+* La forma más simple de sistema de directorio es tener un directorio que contenga todos los archivos.
+* Tener todos los archivos en un solo directorio no fue útil para aplicaciones generales.
+* Un sistema de directorio jerárquico (árbol de directorios) permitió tener tantos directorios como sea necesario agrupados de manera adecuada.
 
 ![](https://www.webopedia.com/FIG/DIRECTOR.gif)
 
 ## Layout
 
-* File systems are stored on disks.
-* Sector 0 of the disk is called Master Boot Record (MBR) and is used to boot the computer.
-* At the end of the MBR is the partition table.
+* Los sistemas de archivos se almacenan en discos.
+* El sector 0 del disco se llama Master Boot Record (MBR) y se usa para iniciar la computadora.
+* Al final del MBR está la tabla de particiones.
 
 ![](https://gcallah.github.io/OperatingSystems/graphics/FileSystemLayout.PNG)
 
 * Boot block:
 * Super block:
+
 * I-node: Almacena la metadata de cada archivo
 
-* How to keep track of which block go with which file?
+* ¿Cómo hacer un seguimiento de qué bloque va con qué archivo?
 
-- Contiguous allocation: All blocks of a file are physically next one of each other.
+- Asignación contigua: todos los bloques de un archivo están físicamente uno al lado del otro.
 
 ![](https://images.slideplayer.com/27/9072630/slides/slide_2.jpg)
 
 > Principal problema: La desfragmentación, es extremadamente caro en memoria secundaria.
 
-- Linked-List allocation: Keep each file as a linked list of disk blocks.
+- Asignación de lista enlazada: mantenga cada archivo como una lista enlazada de bloques de disco.
 
 ![](https://gcallah.github.io/OperatingSystems/graphics/Linkedlist.png)
 
-> Random access is painful (Ya no hay Random access)
-> These pointers are on the disk not on memory
+> El acceso aleatorio es doloroso (Ya no hay acceso aleatorio)
+> Estos punteros están en el disco, no en la memoria
 
-- i-Nodes (index-node): Associate each file with a data structure which lists the attributes and disk addresses of the file's block.
+- I-Nodes (nodo de índice): asocia cada archivo con una estructura de datos que enumere los atributos y las direcciones de disco del bloque del archivo.
 
 ![](https://miro.medium.com/max/2682/1*u6kVsD_Yl3DY43IJAixDqw.png)
 
-* 15 pointers, 12 pointers to data blocks, 13th indirect block, block containing pointers to data blocks, 14th doubly indirect data blocks (128 pointers), 15th triply indirect data blocks.
+* 15 punteros, 12 punteros a bloques de datos, 13 bloque indirecto, bloque que contiene punteros a bloques de datos, 14 bloques de datos doblemente indirectos (128 punteros), 15 bloques de datos indirectos triplicados.
 
-> Maximum File Size: 2113676 data blocks * 512 kB = 1032 GB
-> The main advantage of this scheme is that the i-node need to be in memory only when the corresponding file is opened. (Less overhead)
+> Tamaño máximo de archivo: 2113676 bloques de datos * 512 kB = 1032 GB
+> La principal ventaja de este esquema es que el i-nodo necesita estar en la memoria solo cuando se abre el archivo correspondiente. (Menos gastos generales)
 
 ### Tarea moral
 Revisar que es un i-node.
