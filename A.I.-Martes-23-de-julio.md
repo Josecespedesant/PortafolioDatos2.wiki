@@ -1,3 +1,5 @@
+Primer día de clases.
+
 * Presentación de la clase.
 * Presentación de los estudiantes y el profesor.
 * Lectura de la carta al estudiante.
