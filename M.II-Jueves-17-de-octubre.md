@@ -4,41 +4,43 @@ Se retomó levemente el tema de los inodos.
 
 # Algorítmos de compresión
 
-* Bit-rate reduction involves encoding information using fewer bits than the original representation.
-* Compression can be either lossy or lossless.
-- Lossless compression reduces bits by identifying and eliminating statistical redundancy, no information is lost.
-- Lossy compression reduces bits by identifying unnecessary information and removing it.
-* The process of reducing the size of data file is referred to as data compression.
-* Compression is useful because:
-- It helps reduce resource usage, such as data storage space or transmission capacity.
+* La reducción del bit-rate implica codificar información utilizando menos bits que la representación original.
+* La compresión puede ser con o sin pérdidas.
+- La compresión sin pérdida reduce los bits al identificar y eliminar la redundancia estadística, no se pierde información.
+- La compresión con pérdida reduce bits al identificar información innecesaria y eliminarla.
+* El proceso de reducción del tamaño del archivo de datos se conoce como compresión de datos.
+* La compresión es útil porque:
+- Ayuda a reducir el uso de recursos, como el espacio de almacenamiento de datos o la capacidad de transmisión.
 
-## Lossy compression
+## Compresión con pérdida
 
-* Lossy compression is compression in which some of the information from the original message sequence is lost.
-* This means the original sequences cannot be regenerated from the compressed sequence.
-* Lossy compression is the class of data encoding methods that uses inexact approximations to represent the content.
-* Well-designed lossy compression technology often reduces file sizes significantly before degradation is noticed by the end-user.
-* Lossy compression is mostly commonly used to compress multimedia data (audio, video and images), especially in applications such as streaming media.
+* La compresión con pérdida es la compresión en la que se pierde parte de la información de la secuencia del mensaje original.
+* Esto significa que las secuencias originales no pueden regenerarse a partir de la secuencia comprimida.
+* La compresión con pérdida es la clase de métodos de codificación de datos que utiliza aproximaciones inexactas para representar el contenido.
+* La tecnología de compresión con pérdida bien diseñada a menudo reduce los tamaños de archivo significativamente antes de que el usuario final note la degradación.
+* La compresión con pérdida se usa principalmente para comprimir datos multimedia (audio, video e imágenes), especialmente en aplicaciones como transmisión de medios.
 
-## Lossless compression
+## Compresión sin perdidas
 
-* This algorithms that allows the original data to be perfectly reconstructed from the compressed data.
+* Estos algoritmos permiten que los datos originales se reconstruyan perfectamente a partir de los datos comprimidos.
 
-### Huffman code
+### Código Huffman
 
-* David Huffman developed the algorithm as a student in a class on information theory at MIT in 1950.
-* The algorithm is now probably the most prevalently used component of compression algorithm, used as the back end of GZIP, JPEG and many other utilities.
-* The idea behind Huffman coding is assign binary codes the most short as possible to those symbols that occur most frecuently in the data.
-* Symbols infrequently binary codes will be assigned greater length.
-* The Huffman algorithm build a binary tree, this tree is used to assign codes to the input symbols.
-* A first pass on the compressed data is performed to obtain the statistics of symbols.
-* Symbols are arranged in a list according to its probability. This ordered list symbols are the initial node to the tree construction.
+* David Huffman desarrolló el algoritmo como estudiante en una clase de teoría de la información en el MIT en 1950.
+* El algoritmo ahora es probablemente el componente más utilizado del algoritmo de compresión, utilizado como el back-end de GZIP, JPEG y muchas otras utilidades.
+* La idea detrás de la codificación de Huffman es asignar códigos binarios lo más cortos posible a los símbolos que aparecen con mayor frecuencia en los datos.
+* Los símbolos con poca frecuencia se asignarán a códigos binarios de mayor longitud.
+* El algoritmo Huffman construye un árbol binario, este árbol se usa para asignar códigos a los símbolos de entrada.
+* Se realiza un primer paso en los datos comprimidos para obtener las estadísticas de los símbolos.
+* Los símbolos están ordenados en una lista de acuerdo con su probabilidad. Los símbolos de esta lista ordenada son el nodo inicial de la construcción del árbol.
 
-1. If the list contains only one node, finish.
-2. Select the two nodes (L and R) from the list with the smallest probabilities.
-3. A new node (F) is created and build a subtree being F the father of L and R the left and right respectively children. The arc between the F and L nodes are labeled 0 and the arc between nodes F and R is labeled as one.
-4. F is added to the sorted list, with the probability value equal to the sum of to L and R.
+1. Si la lista contiene solo un nodo, finalice.
+2. Seleccione los dos nodos (L y R) de la lista con las probabilidades más pequeñas.
+3. Se crea un nuevo nodo (F) y se crea un subárbol siendo F el padre de L y R los hijos izquierdo y derecho respectivamente. El arco entre los nodos F y L está etiquetado como 0 y el arco entre los nodos F y R está etiquetado como uno.
+4. F se agrega a la lista ordenada, con el valor de probabilidad igual a la suma de L y R.
 
 ![](http://homes.sice.indiana.edu/yye/lab/teaching/spring2014-C343/images/Huffman-tree-Fig5.24.png)
 
 ## Huffman code (Decompression)
+
+El proceso de descompresión es simplemente una cuestión de traducir el flujo de códigos de prefijo a un valor de byte individual, generalmente atravesando el árbol de Huffman nodo por nodo a medida que cada bit se lee del flujo de entrada. Alcanzar un nodo hoja necesariamente termina la búsqueda de ese valor de byte particular. El valor de la hoja representa el carácter deseado. Por lo general, el Árbol Huffman se construye utilizando datos ajustados estadísticamente en cada ciclo de compresión, por lo tanto, la reconstrucción es bastante simple. De lo contrario, la información para reconstruir el árbol debe enviarse por separado.
