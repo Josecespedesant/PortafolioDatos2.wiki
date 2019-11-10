@@ -9,6 +9,8 @@ Se compararon los distintos tipos de RAID.
 * Se utiliza el bit de paridad.
 * Tiene discos para datos y discos para paridad.
 
+![](http://1.bp.blogspot.com/-IfdbR-ES_pM/Ts0abiXIkfI/AAAAAAAAAs4/7a5ZUcZdeXk/s1600/raid2.jpg)
+
 ## RAID 5
 
 * Striping a nivel de bloque.
@@ -29,3 +31,5 @@ Se compararon los distintos tipos de RAID.
 * Doble paridad
 * Resistencia a fallas
 * Striping a nivel de bloques
+
+![](http://www.avadirect.com/Pictures/500/7956959_2.png)
