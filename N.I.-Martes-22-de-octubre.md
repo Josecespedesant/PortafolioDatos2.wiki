@@ -1,1 +1,1 @@
-Se realizaron los quices 8 y 9.
+No hubo lecciones.
