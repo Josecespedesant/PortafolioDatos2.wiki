@@ -31,7 +31,7 @@ Se repasó lo que se vio la clase pasada.
 * Un disco puede contener miles de ellos, cada uno independiente del otro.
 
 * La información en los archivos debe ser persistente: no se ve afectada por la creación o terminación del proceso.
-* La parte del sistema operativo que se ocupa de los archivos se conoce como ** sistema de archivos **.
+* La parte del sistema operativo que se ocupa de los archivos se conoce como **sistema de archivos** .
 
 Existen muchos tipos de sistemas de archivos:
 
