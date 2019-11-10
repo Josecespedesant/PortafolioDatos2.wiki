@@ -1,4 +1,4 @@
-Quiz.
+Quiz 4.
 
 ¿Por qué se modela?
 
@@ -26,7 +26,7 @@ Captura el comportamiento del sistema. Particiona el sistema en pequeñas transa
 * Nombre, atributos y métodos
 * Relaciones:
 - Multiplicidad
-- Reflexion
+- Reflexión
 - Agregación 
 - Composición
 - Generación
@@ -34,11 +34,11 @@ Captura el comportamiento del sistema. Particiona el sistema en pequeñas transa
 ### Diagrama de componentes
 
 * Diagrama de modulo del sistema
-* Relación entre modulos
+* Relación entre módulos
 
 ### Diagrama de despliegue
 
-Paquetes o librerias a instalar.
+Paquetes o librerías a instalar.
 
 ### Diagrama de secuencia
 
