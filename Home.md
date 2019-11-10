@@ -9,4 +9,4 @@ nota final de este rubro. Para el portafolio se brindará una especificación co
 la forma y los aspectos que serán evaluados.
 
 En la parte de la derecha de esta Wiki vendrán las distintas bitácoras con el siguiente formato:
-"**Semana del semestre**" "**.**" "**Si corresponde al primer o segundo día de lecciones de esa semana**" "**.**" "**Fecha**".
+"**Semana del semestre representada por una letra del abecedario**" "**.**" "**Si corresponde al primer o segundo día de lecciones de esa semana**" "**.**" "**Fecha**".
