@@ -53,12 +53,6 @@ Partes de un algoritmo voraz:
 * Una función objetivo que asigna un valor a una solución o una solución parcial.
 * Una función de solución que indicará cuándo hemos descubierto una solución completa.
 
-### Find largest sum
-
-### Find the fewest coins (Cashier's algorithm)
-
-## Probabilistic algorithms
-
 ### Encuentra la suma más grande
 
 ### Encuentra la menor cantidad de monedas (algoritmo del cajero)
