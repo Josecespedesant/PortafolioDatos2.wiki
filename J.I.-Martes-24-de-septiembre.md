@@ -1,61 +1,61 @@
-Design is a plan or drawing produced to show the look and functions of an object before it is built.
+El diseño es un plan o dibujo producido para mostrar el aspecto y las funciones de un objeto antes de su construcción.
 
 Pensar antes de actuar.
 
-We will see some important techniques used in designing efficient algorithms:
+Veremos algunas técnicas importantes utilizadas en el diseño de algoritmos eficientes:
 
-* Divide-and-conquer
-* Backtracking
-* Dynamic programming
-* Greedy algorithms
-* Genetic algorithms
-* Probabilistic algorithms
+* Divide y conquistaras
+* Retroceso
+* Programación dinámica
+* Algoritmos codiciosos
+* Algoritmos genéticos
+* Algoritmos probabilísticos
 
-## Divide and Conquer
+## Divide y conquistaras
 
-* Divide the given problem instance into subproblems.
+* Divida la instancia del problema dado en subproblemas.
 
-* Conquer the subproblems by solving them recursively.
+* Conquista los subproblemas resolviéndolos recursivamente.
 
-* Combine the solutions for the subproblems to a solution for the original problem.
+* Combine las soluciones para los subproblemas a una solución para el problema original.
 
-* When the subproblems are large enough to solve recursively, we are at the recursive case.
+* Cuando los subproblemas son lo suficientemente grandes como para resolver de forma recursiva, estamos en el caso recursivo.
 
-* Once the problem becomes small enough that we no longer recurse, we are at the base case.
+* Una vez que el problema se vuelve lo suficientemente pequeño como para que ya no recurramos, estamos en el caso base.
 
 ### Características:
 
-* Recursive: solving the problem relies on successive calls to itself, each with a subproblem.
+* Recursivo: resolver el problema se basa en llamadas sucesivas a sí mismo, cada una con un subproblema.
 
-* Very efficient.
+* Muy eficiente.
 
-* Can be naturally parallelized.
+* Se puede paralelizar naturalmente.
 
-Examples:
+Ejemplos:
 
-* Binary search
-* Mergesort
+* Búsqueda binaria
+* Merge Sort
 
-## Backtracking
+## Retroceso
 
-* Is a methodical way of trying out various sequences of decisions, until you find one that works.
+* Es una forma metódica de probar varias secuencias de decisiones, hasta que encuentre una que funcione.
 
-* Systematicaly trying and eliminating possibilities.
+* Probar y eliminar sistemáticamente las posibilidades.
 
-* Find all or some solutions.
+* Encuentra todas o algunas soluciones.
 
-* Used extensively by languages like Prolog.
+* Utilizado ampliamente por idiomas como Prolog.
 
-* You can see the possible solutions as a tree.
+* Puedes ver las posibles soluciones como un árbol.
 
-* Naturally backtracking is a recursive algorithm.
+* Naturalmente, el retroceso es un algoritmo recursivo.
 
-* Problem space consists of states (nodes) and actions (path that lead to new states). When in a node can only see paths to connected nodes.
+* El espacio del problema consta de estados (nodos) y acciones (ruta que conduce a nuevos estados). Cuando está en un nodo solo puede ver rutas a los nodos conectados.
 
-* If a node only leads to failure go back to its "parent" node. Try other alternatives. If these all lead to failure then more backtracking may be necessary.
+* Si un nodo solo conduce a una falla, regrese a su nodo "padre". Prueba otras alternativas. Si todo esto conduce al fracaso, entonces puede ser necesario retroceder más.
 
 Ejemplo:
 
 * Problema de las 8 reinas
 
-## Dynamic programming
+## Programación dinámica
