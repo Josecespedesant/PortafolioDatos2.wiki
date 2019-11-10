@@ -1,24 +1,63 @@
 Al inicio de la clase se realizaron grupos para plantear una exposición dinámica acerca de los RAID.
 
+* Redundancia: Capacidad de tolerar fallos y reponerse ante ellos.
+* Data strpinig: Es una técnica para dividir lógicamente datos secuenciales (como un archivo).
+* Miroring: Una forma de obtener redundancia.
+
 ## RAID 0
 
-Tiene striping a nivel de bloque, divide el bloque del archivo entre los dos archivos, no tiene paridad, no tiene miroring, no tengo redundancia, es más eficiente en espacio y en tiempo de acceso.
+* Striping a nivel de bloque.
+* Divide el bloque del archivo entre los dos archivos.
+* No tiene paridad.
+* No tiene miroring.
+* No tiene redundancia.
+* Mínimo 2 discos duros.
+* Más eficiente en espacio y en tiempo de acceso.
 
-Redundancia: Capacidad de tolerar fallos y reponerse ante ellos.
-Miroring: Una forma de obtener redundancia.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Raid0.png/220px-Raid0.png)
 
-## RAID 1
+## RAID 1 (Espejo)
 
-Se crea una copia exacta (o espejo) de un conjunto de datos en dos o más discos. Esto resulta útil cuando queremos tener más seguridad desaprovechando capacidad.
+* No tiene striping.
+* Tiene miroring.
+* Tiene redundancia.
+* Mínimo 2 discos duros.
+* Resulta útil cuando queremos tener más seguridad desaprovechando capacidad.
+
+![](https://www.microgamma.com/tecnologia/i/461px-Raid1.png)
 
 ## RAID 3
 
-Divide los datos a nivel de bytes en lugar de bloques, no es muy utilizado, permite la transferencia, de datos, videos e imagenes, se necesitan mínimo 3 discos, uno de ellos para datos de paridad.
+* Striping a nivel de bytes.
+* No es muy utilizado.
+* Tiene redundancia.
+* Permite transferencia de datos, videos e imágenes.
+* Mínimo 3 discos duros.
+* Uno de los discos duros para datos de paridad.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Raid3.png/220px-Raid3.png)
 
 ## RAID 4
 
-La diferencia entre el raid 4 y 3 es que no se divide en bytes, se divide en bloques, tiene un disco exclusivo para la paridad, efectivo para almacenar archivos de gran tamaño y tener un control de errores. Su acceso es independiente, tiene un mínimo de 3 discos, donde 2 son para datos y 1 para paridad, se almacena en volumenes dinámicos, los volumenes trabajan de forma independiente. Los procesos de escritura se hacen muy lentos por efecto cuello de botella.
+* Striping a nivel de bloque.
+* Disco duro exclusivo para la paridad.
+* Efectivo para almacenar archivos de gran tamaño y tener control de errores.
+* Tiene redundancia.
+* Acceso independiente.
+* Mínimo 3 discos duros donde 2 son para control de errores y 1 para paridad.
+* Se almacena en volúmenes dinámicos.
+* Los volúmenes trabajan de forma independiente.
+* Los procesos de escritura se hacen muy lentos por efecto cuello de botella.
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/d4/Raid4.png)
 
 ## RAID 5
 
-También llamado particion de paridad, es una división de datos a nivel de bloques que distribuye la información de paridad entre todos los discos miembros del conjunto. Es el más usado.
+* También llamado partición de paridad.
+* Striping a nivel de bloque.
+* Distribuye la información de paridad entre todos los discos.
+* Mínimo 3 discos duros.
+* Lectura rápida, escritura lenta porque la paridad tiene que seer calculada.
+* Es el más usado.
+
+![](https://sites.google.com/site/servidores153uteq/_/rsrc/1441383421491/raid-de-discos/arreglo-5-y-6/raid%205.png?height=236&width=320)
