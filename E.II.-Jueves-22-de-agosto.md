@@ -1,8 +1,8 @@
 Se realizó el segundo quiz del semestre.
 
-# Análisis de algorítmos
+# Análisis de algoritmos
 
-Un algorítmo es un conjunto finito de instrucciones precisas para resolver un problema (Es decir, es efectivo).
+Un algoritmo es un conjunto finito de instrucciones precisas para resolver un problema (Es decir, es efectivo).
 
 Características:
 * Preciso
@@ -24,7 +24,7 @@ Características:
 * Pseudocódigo
 * Diagrama de flujo (el mejor para entender)
 
-## ¿Qué es análisis de algorítmos?
+## ¿Qué es análisis de algoritmos?
 
 Metodología para estimar el consumo de recursos.
 
@@ -37,11 +37,11 @@ Alan Turing
 ![](https://www.thefamouspeople.com/profiles/images/alan-turing-1.jpg)
 (Es conveniente tener una medida de la cantidad de trabajo involucrado).
 
-## ¿Por qué analisamos algorítmos?
+## ¿Por qué analizamos algoritmos?
 - Para saber si sirve para ser usado ene otras aplicaciones.
-- Se suelen comparar algorítmos para un mismo fin.
-- Predecir rendimiento, afinar parámetros, comparar algorítmos.
-- Mejorar entendimiento y mejorar el algorítmo.
+- Se suelen comparar algoritmos para un mismo fin.
+- Predecir rendimiento, afinar parámetros, comparar algoritmos.
+- Mejorar entendimiento y mejorar el algoritmo.
 
 ## Factores que afectan el tiempo de corrida
 
@@ -51,13 +51,13 @@ Alan Turing
 - OS
 - Desarrollador
 - Tamaño del input
-- Otras aplicaciones ejecutandose
+- Otras aplicaciones ejecutándose
 
-## ¿Cómo determinamos si un algorítmo es "bueno"? ¿cómo comparamos dos algorítmos?
+## ¿Cómo determinamos si un algoritmo es "bueno"? ¿cómo comparamos dos algoritmos?
 
-- Tiempo (CPU): ¿Cuánto durará una implementación de un algorítmo en partícular en una PC en particular?
+- Tiempo (CPU): ¿Cuánto durará una implementación de un algoritmo en particular en una PC en particular?
 - Espacio (Disco/Memoria) ¿Cuánto consume?
-- Perifericos
+- Periféricos
 - Cualquier recurso del PC
 
 ### Existen tres modelos
@@ -72,8 +72,8 @@ Alan Turing
 
 ## Complejidad en tiempo
 
-- Clasificar la cantidad de tiempo que toma el algorítmo.
-- Representa el algorítmo en función del tamaño del input.
+- Clasificar la cantidad de tiempo que toma el algoritmo.
+- Representa el algoritmo en función del tamaño del input.
 - Focus en operaciones primitivas.
 - La complejidad en tiempo es estimada mediante el conteo de instrucciones elementales.
 - Analiza la taza de crecimiento de la función.
