@@ -1,52 +1,57 @@
-# Dynamic Programming
+# Programación dinámica
 
-* Is a method for solving optimization problems by breaking them down into simpler problems (like divide and conquer).
-* After solve the simpler problems, DP combine the simpler problems, DP combine the simpler solutions to form a solution to the problem.
-* Richard E. Bellman invented dynamic programming in 1957.
+![](https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Richard_Ernest_Bellman.jpg/220px-Richard_Ernest_Bellman.jpg)
 
-Characteistics that must present a problem to be solved using DP:
-* Optimal substructure: solution of a given optimization problem can be found by combination of optimal solution to its subproblems.
-* Overlapping subproblems: The space of subproblems must be small, you have to solve the same subproblem over and over.
+* Es un método para resolver problemas de optimización dividiéndolos en problemas más simples (como divide y conquistaras).
+* Después de resolver los problemas más simples, DP combina los problemas más simples, DP combina las soluciones más simples para formar una solución al problema.
+* Richard E. Bellman inventó la programación dinámica en 1957.
 
-In the case of fibonacci numbers we have:
+Características que deben presentar un problema a resolver utilizando DP:
 
-* Optimal substructure: Each solution to a sub problem is optimal, we have two base cases that are optimal (exact) fib(0) and fib (1).
-* Overlapping subproblems: You have to calculate the same problem over and over, for example in the case of fib(10), you have to calculate fib(7) three times.
+* Subestructura óptima: la solución de un problema de optimización dado se puede encontrar mediante la combinación de una solución óptima a sus subproblemas.
 
-La diferencia entre divide y vencerás y programación dinámica es que en divide y venceras resolver un caso base no ayuda a solucionar otro, lo cual es lo contrario a lo que ocurre en la programación dinámica, donde un caso base si sirve para resolver otros casos base.
+* Subproblemas superpuestos: el espacio de los subproblemas debe ser pequeño, debe resolver el mismo subproblema una y otra vez.
 
-"Approach button-up"
+En el caso de los números de Fibonacci tenemos:
 
-## Memorization
+* Subestructura óptima: cada solución a un subproblema es óptima, tenemos dos casos base que son óptimos (exactos) fib (0) y fib (1).
 
-* After computing a solution to a subproblem, store it in a table. 
-* Computing the solution, in a bottom-up fashin, try solving the subproblems first and use their solution to solve bigger problems.
+* Subproblemas superpuestos: debe calcular el mismo problema una y otra vez, por ejemplo, en el caso de fib (10), debe calcular fib (7) tres veces.
 
-* Find the longest common substring:
-- "tofoodie" and "toody"
-- The answer should be "ood"
+La diferencia entre divide y vencerás y programación dinámica es que en divide y vencerás resolver un caso base no ayuda a solucionar otro, lo cual es lo contrario a lo que ocurre en la programación dinámica, donde un caso base si sirve para resolver otros casos base.
+
+"Acercamiento button-up"
+
+## Memorización
+
+* Después de calcular una solución a un subproblema, guárdelo en una tabla.
+* Calculando la solución, de manera ascendente, intente resolver los subproblemas primero y use su solución para resolver problemas mayores.
+
+* Encuentra la subcadena común más larga:
+- "tofoodie" y "toody"
+- La respuesta debería ser "ood"
 
 ### Tarea moral
 investigar knapsack problem con programación dinámica y algorítmos genéticos
 
-## Greedy Algorithms
+## Greedy Algorithms (Algoritmos voraces)
 
-* Algorithms for optimization problems usually go through a sequence of steps with a set of choices at each step
-* A greedy algorithm always makes the choice that looks better at the moment.
-* Makes a locally optimal choice in the hope that this choice will lead to a global optimal solution.
-* In some cases it doesn't provide an optimal solution.
-* It can approximate an optimal solution.
-* Optimal solution depends on an heuristic function.
+* Los algoritmos para problemas de optimización generalmente pasan por una secuencia de pasos con un conjunto de opciones en cada paso
+* Un algoritmo codicioso siempre hace la elección que se ve mejor en este momento.
+* Hace una elección óptima localmente con la esperanza de que esta opción conduzca a una solución óptima global.
+* En algunos casos no proporciona una solución óptima.
+* Puede aproximarse a una solución óptima.
+* La solución óptima depende de una función heurística.
 
-* Dijkstra Algorithm
+* Algoritmo de Dijkstra
 
-Parts of a greedy algorithm:
+Partes de un algoritmo voraz:
 
-* A candidate set from which a solution is created.
-* A selection function, which chooses the best candidate to be added to the solution.
-* A feasibility function, that is used to determine if a candidate can be used to contribute to a solution.
-* An objective function which assigns a value to a solution or a partial solution.
-* A solution function which will indicate when we have discovered a complete solution.
+* Un conjunto de candidatos a partir del cual se crea una solución.
+* Una función de selección, que elige el mejor candidato para ser agregado a la solución.
+* Una función de viabilidad, que se utiliza para determinar si un candidato puede ser utilizado para contribuir a una solución.
+* Una función objetivo que asigna un valor a una solución o una solución parcial.
+* Una función de solución que indicará cuándo hemos descubierto una solución completa.
 
 ### Find largest sum
 
@@ -54,60 +59,69 @@ Parts of a greedy algorithm:
 
 ## Probabilistic algorithms
 
-* When an algorithm faces a decision, sometimes it can be preferable to take a random course of action instead of figuring out which alternative is the best.
-* For example, finding the optimal solution requires too much time or resources.
+### Encuentra la suma más grande
 
-* Even with the same input, the algorithm behavior will vary on each execution.
-* Running time and result may vary too.
-* Compared to deterministic algorithms, could fail or never end running as long as the probability for those events is too low.
-* A probabilistic algorithm can find different solutions for the same input.
+### Encuentra la menor cantidad de monedas (algoritmo del cajero)
 
-### Even if an algorithm is deterministic, that does not guarantee that solution is accurate, why?
+## Algoritmos probabilísticos
+
+* Cuando un algoritmo se enfrenta a una decisión, a veces puede ser preferible tomar un curso de acción aleatorio en lugar de averiguar qué alternativa es la mejor.
+* Por ejemplo, encontrar la solución óptima requiere demasiado tiempo o recursos.
+
+* Incluso con la misma entrada, el comportamiento del algoritmo variará en cada ejecución.
+* El tiempo de ejecución y el resultado también pueden variar.
+* En comparación con los algoritmos deterministas, podría fallar o nunca terminar de ejecutarse siempre que la probabilidad de esos eventos sea demasiado baja.
+* Un algoritmo probabilístico puede encontrar diferentes soluciones para la misma entrada.
+
+### Incluso si un algoritmo es determinista, eso no garantiza que la solución sea precisa, ¿por qué?
 
 R/ Por un fallo en el hardware.
 
 ### Categories:
 
-* Numeric algorithms:
-- Approximate solution
-- With a probability of 90% of giving an accurate solution.
-- Higher runtime means better results.
+### Categorías:
 
-* Las Vegas algorithms:
-- Random choices
-- If can't find the solution, the algorithm will let know.
-- Is possible to retry with the same data until the right solution is achieved.
+* Algoritmos numéricos:
+- Solución aproximada
+- Con una probabilidad del 90% de dar una solución precisa.
+- Mayor tiempo de ejecución significa mejores resultados.
 
-* Monte Carlo algorithms:
-- Calculate right solution with a high degree of probability.
-- Longer runtime increases the probability of right answer.
+* Algoritmos de Las Vegas:
+- Elecciones aleatorias
+- Si no puede encontrar la solución, el algoritmo lo hará saber.
+- Es posible volver a intentar con los mismos datos hasta que se logre la solución correcta.
 
-Some thoughts on web development:
-* A web page is any document that is suitale for the www and web browser
-* A web page is written in some kind of code (HTML, XML, JS) that the browser can parse and render to the user.
-* You can talk to static pages which the content is static and cannot change unless you edit the actual page.
-* Dynamic pages can change the content depending of some logic. These are generated by the server.
+* Algoritmos de Monte Carlo:
+- Calcular la solución correcta con un alto grado de probabilidad.
+- Un tiempo de ejecución más prolongado aumenta la probabilidad de una respuesta correcta.
 
-A web application is software. Software that can run on a web browser.
+# Algunas reflexiones sobre el desarrollo web:
 
-As any other well-written software application, a web application is composed of layers:
-- Presentation or UI layer
-- Business or logic layer
-- Data layer
+* Una página web es cualquier documento que sea adecuado para www y navegador web
+* Una página web está escrita en algún tipo de código (HTML, XML, JS) que el navegador puede analizar y representar al usuario.
+* Puede hablar con páginas estáticas cuyo contenido es estático y no puede cambiar a menos que edite la página real.
+* Las páginas dinámicas pueden cambiar el contenido dependiendo de alguna lógica. Estos son generados por el servidor.
 
-To run the complete application, many components are needed:
+Una aplicación web es software. Software que puede ejecutarse en un navegador web.
+
+Como cualquier otra aplicación de software bien escrita, una aplicación web se compone de capas:
+- Presentación o capa de interfaz de usuario
+- Capa empresarial o lógica
+- Capa de datos
+
+Para ejecutar la aplicación completa, se necesitan muchos componentes:
 - Broswer
-- DB server
-- Application server
+- Servidor de base de datos
+- Servidor de aplicaciones
 
-* If you are going to build a web application you have to choose different technologies for each component.
-* In Web 1.0, full pages were generated on the server side and the sent to the browser which will render them to the user.
+* Si va a crear una aplicación web, debe elegir diferentes tecnologías para cada componente.
+* En la Web 1.0, se generaron páginas completas en el lado del servidor y se enviaron al navegador que las presentará al usuario.
 * La Web 2.0 se pudo agregar lógica del lado del cliente.
 
-* In Web 2.0 more functionality is on the client side. Using Javascript, the UI is more rich and interactive.
-* Web applications use AJAX more intensively to improve the UX.
-* Server exposes its functionality through web API's (fancy name for REST WebServices)
-* AJAX stands for Asynchronous Javascript an XML. Allows to bring sections of pages in the background.
-* There are many frameworks/toolkits/languages to build web applications. When you are about to create a new application is recommended to use these tools.
-* Some of these tools are server side and others are client side. Keep that in mind.
-* For example, AngularJS is a client-side. Node.js is server-side.
+* En la Web 2.0 hay más funcionalidades en el lado del cliente. Usando Javascript, la interfaz de usuario es más rica e interactiva.
+* Las aplicaciones web usan AJAX con mayor intensidad para mejorar la experiencia de usuario.
+* El servidor expone su funcionalidad a través de las API web (nombre elegante para REST WebServices)
+* AJAX significa Javascript asíncrono y XML. Permite traer secciones de páginas en segundo plano.
+* Hay muchos marcos / juegos de herramientas / idiomas para construir aplicaciones web. Cuando esté a punto de crear una nueva aplicación, se recomienda utilizar estas herramientas.
+* Algunas de estas herramientas son del lado del servidor y otras son del lado del cliente. Ten eso en mente.
+* Por ejemplo, AngularJS es un lado del cliente. Node.js es del lado del servidor.
