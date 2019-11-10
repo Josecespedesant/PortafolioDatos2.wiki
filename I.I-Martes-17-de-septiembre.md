@@ -10,7 +10,7 @@ Calidad de producto: ISO.
 
 Características que debe tener el producto final.
 
-##Requerimiento no funcional
+## Requerimiento no funcional
 
 Archivos de calidad, atributos de calidad.
 
